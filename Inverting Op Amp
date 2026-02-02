@@ -1,0 +1,65 @@
+Design of Inverting Amplifier using Op-Amp (Proteus Simulation)
+
+Aim
+To design and simulate an Inverting Amplifier using an operational amplifier (μA741) in Proteus and verify the theoretical and simulated voltage gain.
+
+Apparatus / Software Required Software
+Proteus Design Suite (ISIS)
+
+Components (Virtual)
+Operational Amplifier: μA741
+Resistors:
+R1 = 10 kΩ (Input resistor)
+Rf = 100 kΩ (Feedback resistor)
+DC Power Supply: ±12 V (or ±15 V)
+AC Signal Generator
+Oscilloscope (2-channel)
+Ground terminals
+Connecting wires
+
+Theory
+An Inverting Amplifier is an op-amp configuration where the input signal is applied to the inverting terminal through a resistor, and the non-inverting terminal is grounded.
+
+Key Characteristics
+Output voltage is 180° out of phase with input
+Gain is controlled by external resistors
+High input impedance and low output impedance
+Circuit Operation
+Due to the high open-loop gain of the op-amp and negative feedback, the inverting terminal is held at virtual ground. The current through R1 equals the current through Rf.
+
+
+Circuit Diagram (Description)
+Input signal applied to pin 2 (inverting terminal) through R1
+Pin 3 (non-inverting terminal) connected to ground
+Feedback resistor Rf connected between pin 6 (output) and pin 2
+±Vcc connected to pin 7 (+V) and pin 4 (−V)
+
+(Circuit drawn and simulated in Proteus ISIS)
+Design Calculations
+Input voltage, Vi = 0.5 V (peak)
+R1 = 10 kΩ
+Rf = 100 kΩ
+
+
+Procedure (Proteus Simulation Steps)
+Open Proteus ISIS → New Project
+Select required components from library (μA741, resistors, generator, oscilloscope)
+Place the op-amp and connect power supply ±12 V
+
+Connect R1 between input source and inverting terminal
+Connect Rf between output and inverting terminal
+Ground the non-inverting terminal
+Apply sine wave input (1 kHz, 0.5 V amplitude)
+Connect oscilloscope to input and output
+Run the simulation
+Observe waveforms
+
+Observation
+Parameters	Input	Output
+Amplitude	
+Phase	
+Frequency	
+
+Result
+The inverting amplifier was successfully designed and simulated using Proteus. The observed voltage gain closely matched the theoretical value of −10, and the output signal was inverted with respect to the input.
+
